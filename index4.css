@@ -1,0 +1,80 @@
+body{
+    background-color: wheat;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+ 
+form{
+    background-color: white;
+    max-width: 600px;
+    margin: 40px auto;
+    border-radius: 5px;
+    padding: 20px 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+ 
+}
+ 
+h2{
+    text-align: center;
+    color: #333;
+    margin-top: 30px;
+}
+ 
+fieldset
+{
+ 
+    border: 1px solid black;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+ 
+legend
+{
+    font-weight: bold;
+    color: blue;
+}
+ 
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="url"],
+textarea,
+select{
+    width:100%;
+    padding:3px;
+    margin-top: 3px;
+    margin-bottom: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+ 
+}
+ 
+label{
+    font-weight: bold;
+    color: #333;
+}
+ 
+input[type="submit"],
+input[type="reset"]
+{
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-right: 20px;
+    cursor: pointer;
+    font-size: 18px;
+ 
+}
+ 
+input[type="submit"]:hover,
+input[type="reset"]:hover
+{
+    background-color: orange;
+    border-radius: 10px;
+}
+ 
